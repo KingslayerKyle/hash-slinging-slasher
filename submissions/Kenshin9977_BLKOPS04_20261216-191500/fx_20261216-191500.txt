@@ -1,0 +1,8 @@
+22815d35e6ec483d,_t6/maps/zombie/fx_zmb_wall_buy_bowie
+5ecf446360f8335d,_t6/maps/zombie/fx_zmb_wall_buy_claymore
+188e3a8e43e8ad35,_t6/maps/zombie/fx_zmb_wall_buy_semtex
+1826df0980c62434,_t6/maps/zombie/fx_zmb_wall_buy_taseknuck
+232146af54dae299,water/fx8_rain_impact_md
+22c969af5490a83c,water/fx8_rain_impact_sm
+a86840611a72cf6,wz/fx8_exp_grenade_smoke_lg
+50a6b2497d454910,zm_ai/fx8_dog_lightning_buildup
