@@ -1,0 +1,5 @@
+159066ee17c5dfc7,rex/wpn/sh_xsh1/weap_rex_xsh1_fire_npc_fcg_02.qnn.85.48000.all
+249ec666277fcd38,rex/wpn/sh_xsh1/weap_rex_xsh1_fire_npc_fcg_01.qnn.85.48000.all
+2f2be45cd7a08829,rex/wpn/sh_xsh1/weap_rex_xsh1_fire_npc_fcg_04.qnn.85.48000.all
+3f7d1b385235effc,rex/wpn/sh_xsh1/weap_rex_xsh1_fire_npc_fcg_05.qnn.85.48000.all
+5db87e5599cc3a12,rex/wpn/sh_xsh1/weap_rex_xsh1_fire_npc_fcg_03.qnn.85.48000.all
