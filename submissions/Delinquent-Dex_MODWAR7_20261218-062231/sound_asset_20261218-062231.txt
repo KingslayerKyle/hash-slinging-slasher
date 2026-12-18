@@ -1,0 +1,2 @@
+33d95f4730014d,iw9/sp/shipaf/dx_sp_ship_insb_ghos_gogogo.pnn.75.48000.english
+dd3f330f457b723,iw9/sp/shipaf/dx_sp_ship_insb_ghos_gogogo.pnn.75.48000.english_safe
