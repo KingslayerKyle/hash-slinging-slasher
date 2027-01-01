@@ -1,0 +1,3 @@
+2c48ec1867af83b2,wpn/turret/pbr/front_turret/fire/wpn_pbr_front_fire_loop.ll75.pc.all.snd
+35031eeea8ee0604,wpn/turret/pbr/front_turret/fire/wpn_pbr_front_fire_start.ln75.pc.all.snd
+48a06a979f6b8a16,wpn/turret/pbr/front_turret/fire/wpn_pbr_front_fire_stop.ln75.pc.all.snd
